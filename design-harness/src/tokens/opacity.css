@@ -1,0 +1,9 @@
+@theme {
+  --opacity-0: 0;
+  --opacity-25: 0.25;
+  --opacity-50: 0.5;
+  --opacity-75: 0.75;
+  --opacity-disabled: 0.4;
+  --opacity-hover: 0.85;
+  --opacity-100: 1;
+}
